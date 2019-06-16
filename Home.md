@@ -11,5 +11,3 @@ Welcome to the gotest_rest wiki!
     "email" : "ashu@ggg.com",
     "password" : "ashu"
 }
-
-### Request Body
